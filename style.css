@@ -13,3 +13,12 @@ html, body{
     align-items: center;
     background-color: burlywood;
 }
+.calculatorSection{
+    width: 50%;
+    height: 60%;
+    border: 0.3px solid black;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
